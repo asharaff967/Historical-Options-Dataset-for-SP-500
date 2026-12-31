@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Project: FINTECH 590 group project, Group 2. A backtest ready historical options dataset for S&P 500 stocks (2004 onward). We join OptionMetrics option data with point in time S&P 500 membership, verified earnings announcement timing, and realistic trading cost inputs. See README.md for the full idea and course requirements.
+Project: FINTECH 590 group project, Group 2. A backtest ready historical options dataset for S&P 500 stocks (2004 onward). We join OptionMetrics option data with point in time S&P 500 membership, verified earnings announcement timing, and realistic trading cost inputs. See README.md for the results and docs/course_brief.md for the course requirements.
 
 ## How to behave
 
